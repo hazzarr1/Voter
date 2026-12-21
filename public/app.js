@@ -1,4 +1,4 @@
-// Voter frontend: a dependency-free single-page app with hash routing.
+// Demos frontend: a dependency-free single-page app with hash routing.
 // All user-provided text is inserted via textContent (never innerHTML).
 
 const $app = document.getElementById('app');
@@ -381,7 +381,7 @@ function authView(mode, params) {
   const country = isReg && h('select', { name: 'country', required: true },
     countries.map((c) => h('option', { value: c.code }, c.name)));
   render(
-    h('h1', {}, isReg ? 'Join Voter' : 'Log in'),
+    h('h1', {}, isReg ? 'Join Demos' : 'Log in'),
     isReg && h('p', { class: 'muted' }, 'Choose the country you live in. Your vote counts in that country’s resident tally; everywhere else it counts toward global opinion.'),
     h('form', {
       class: 'stack',

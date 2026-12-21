@@ -87,7 +87,7 @@ const COUNTRIES = [
   ['XD', 'Demoland', 'Demo Assembly (sample data)', null],
 ];
 
-export function openDb(file = process.env.DB_FILE || 'data/voter.db') {
+export function openDb(file = process.env.DB_FILE || 'data/demos.db') {
   if (file !== ':memory:') mkdirSync(dirname(file), { recursive: true });
   const db = new DatabaseSync(file);
   db.exec('PRAGMA foreign_keys = ON;');

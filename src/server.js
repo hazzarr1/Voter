@@ -7,7 +7,7 @@ const db = openDb();
 const server = createServer(createApp(db));
 const port = Number(process.env.PORT) || 3000;
 
-server.listen(port, () => console.log(`Voter running on http://localhost:${port}`));
+server.listen(port, () => console.log(`Demos running on http://localhost:${port}`));
 
 // Optional periodic sync of legislation from official sources.
 const minutes = Number(process.env.SYNC_INTERVAL_MINUTES) || 0;

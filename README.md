@@ -1,8 +1,10 @@
-# Voter
+# Demos
 
 **Read real legislation from around the world, debate it, and vote on it directly.**
 
-Voter imports the bills that national legislatures are working on, straight from official
+*Dēmos* (δῆμος) is Greek for "the people", the root of the word *democracy*.
+
+Demos imports the bills that national legislatures are working on, straight from official
 parliamentary sources. Citizens can read them, argue for and against them, and cast their own vote.
 For every decided bill it shows what the people wanted next to what their representatives actually did.
 
@@ -45,7 +47,7 @@ npm run import -- --limit 200     # how many recently updated bills to fetch per
 | Variable | Default | Purpose |
 |---|---|---|
 | `PORT` | `3000` | HTTP port |
-| `DB_FILE` | `data/voter.db` | SQLite database path |
+| `DB_FILE` | `data/demos.db` | SQLite database path |
 | `CONGRESS_API_KEY` | `DEMO_KEY` | Free key from <https://api.congress.gov/sign-up/>. `DEMO_KEY` is heavily rate-limited. |
 | `SYNC_INTERVAL_MINUTES` | off | Re-import legislation automatically while the server runs |
 | `NODE_ENV` | | Set to `production` to mark cookies `Secure` (requires HTTPS) |
